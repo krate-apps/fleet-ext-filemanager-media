@@ -1,48 +1,48 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.filemanager-media",
   "pages": [
     {
       "id": "preview",
-      "title": "Media Preview",
+      "title": "pages.preview.title",
       "route": "/ext/org.fleet.filemanager-media/preview"
     }
   ],
   "panels": [
     {
       "id": "fm-media",
-      "title": "Media Preview",
+      "title": "panels.fm-media.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "fm-preview",
-      "title": "Image preview (path under download_roots)",
+      "title": "forms.fm-preview.title",
       "fields": [
         {
           "name": "path",
-          "label": "Image path",
+          "label": "forms.fm-preview.fields.path.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.fm-preview.fields.path.placeholder"
         }
       ],
-      "description": "Adjust Image preview (path under download_roots) — essentials first, extras under More options."
+      "description": "forms.fm-preview.description"
     },
     {
       "id": "fm-mediainfo",
-      "title": "MediaInfo for a path",
+      "title": "forms.fm-mediainfo.title",
       "fields": [
         {
           "name": "path",
-          "label": "Media file path",
+          "label": "forms.fm-mediainfo.fields.path.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.fm-mediainfo.fields.path.placeholder"
         }
       ],
-      "description": "Adjust MediaInfo for a path — essentials first, extras under More options."
+      "description": "forms.fm-mediainfo.description"
     }
   ]
 }

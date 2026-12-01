@@ -1,0 +1,12 @@
+{
+  "forms.fm-mediainfo.description": "Adjust MediaInfo for a path — essentials first, extras under More options.",
+  "forms.fm-mediainfo.fields.path.label": "Media file path",
+  "forms.fm-mediainfo.fields.path.placeholder": "/data/downloads",
+  "forms.fm-mediainfo.title": "MediaInfo for a path",
+  "forms.fm-preview.description": "Adjust Image preview (path under download_roots) — essentials first, extras under More options.",
+  "forms.fm-preview.fields.path.label": "Image path",
+  "forms.fm-preview.fields.path.placeholder": "/data/downloads",
+  "forms.fm-preview.title": "Image preview (path under download_roots)",
+  "pages.preview.title": "Media Preview",
+  "panels.fm-media.title": "Media Preview"
+}
